@@ -534,6 +534,19 @@
       "model_reference": "ee44cac9d90c8d3d643bb48db6968449c3c2e814",
       "workflow_run_id": "46098083339",
       "id": "96b0ef9ba1e5ddca21533b8e"
+    },
+    {
+      "timestamp": "2026-11-29T01:00:00+00:00",
+      "probability": 0.01121783065945035,
+      "risk_level": "Low",
+      "protocol": "monitoring_any_breach_v2",
+      "alpha": 0.1,
+      "calibrated": true,
+      "source": "workflow",
+      "recorded_at": "2026-11-29T02:30:31.042117+00:00",
+      "model_reference": "9fabd614aff2faf94efeba60045f89ac73faefc3",
+      "workflow_run_id": "46215877130",
+      "id": "ee7c798fbdb02e03f8626443"
     }
   ]
 }
